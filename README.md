@@ -19,9 +19,14 @@ npm run build:single
 
 ## Host on GitHub Pages
 
-1. Push this folder to a new GitHub repository (with `main` as the default branch).
-2. In your GitHub repository, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
-3. Every push to `main` automatically runs `.github/workflows/deploy.yml` and publishes your live site!
+### Option A — Instant (Deploy from `docs/` branch, no build needed)
+1. Open **Settings → Pages → Build and deployment → Source** and select **Deploy from a branch**.
+2. Choose branch **`main`** and folder **`/docs`**, then click **Save**.
+3. Your live mobile & desktop site will be online at `https://gulfazcoder.github.io/i-love-you-flower/`.
+
+### Option B — Automatic via GitHub Actions
+1. Open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
+2. Every push to `main` automatically runs `.github/workflows/deploy.yml`.
 
 ## Controls
 

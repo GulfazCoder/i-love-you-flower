@@ -6,6 +6,7 @@
     "start": "npm install && vite --open",
     "dev": "vite",
     "build": "vite build",
+    "build:docs": "vite build --outDir docs",
     "build:single": "vite build --mode single --outDir dist-single",
     "preview": "vite preview",
     "fonts": "python3 tools/build_fonts.py"

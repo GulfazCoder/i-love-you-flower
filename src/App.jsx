@@ -27,6 +27,11 @@ export default function App() {
 
   return (
     <>
+      {!data && (
+        <div className="loading" aria-live="polite">
+          <span>I love you · 117 languages</span>
+        </div>
+      )}
       <Canvas
         dpr={quality.dpr}
         gl={{ antialias: false, powerPreference: 'high-performance' }}
